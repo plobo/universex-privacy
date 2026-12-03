@@ -6,24 +6,39 @@
 @media (prefers-color-scheme:dark){:root{--bg:#0b0d14;--fg:#e8eaf0;--muted:#9aa0b4}}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 -apple-system,system-ui,Roboto,sans-serif}
 main{max-width:680px;margin:0 auto;padding:32px 16px 64px}
-h1{font-size:1.8em;line-height:1.2} h2{font-size:1.2em;margin-top:2em} em{color:var(--muted)}
-code{font-size:.9em}
+h1{font-size:1.8em;line-height:1.2} h2{font-size:1.2em;margin-top:2em} h3{font-size:1.05em;margin-top:1.6em} em{color:var(--muted)}
+code{font-size:.9em} a{color:inherit}
 </style></head><body><main>
 <h1>Lightride Privacy Policy</h1>
-<p><em>Last updated: 30 November 2026</em></p>
-<p>Lightride ("the app") is an interactive 3D model of space for iPhone, iPad and Android. This policy explains what the app does with information about you. In short: <strong>it collects nothing about you.</strong></p>
+<p><em>Last updated: 2 December 2026</em></p>
+<p>Lightride ("the app") is an interactive 3D model of space for iPhone, iPad and Android. This policy explains what the app does with information about you. In short: <strong>it collects nothing about you.</strong> The only data that leaves your device is an anonymous report when the app crashes, which you can turn off.</p>
 <h2>What we collect</h2>
-<p>Nothing. The app has no accounts, sign-in, advertising, analytics, crash reporting or tracking. It does not ask for your location, camera, microphone, contacts or photos.</p>
+<p>Nothing about you. The app has no accounts, sign-in, advertising, analytics or tracking. It does not ask for your location, camera, microphone, contacts or photos.</p>
+<h3>Crash reports (anonymous, on by default, can be turned off)</h3>
+<p>If the app crashes, it sends a crash report to <strong>Firebase Crashlytics</strong>, a Google service, so the bug can be found and fixed. A report contains only:</p>
+<ul>
+<li>the technical details of the crash (where in the app's code it happened);</li>
+<li>your device model, operating system version, app version, and free memory and storage at the time;</li>
+<li>a random identifier created for this installation of the app (it is not your name, account, phone number, email or advertising ID, and it changes if you reinstall the app);</li>
+<li>the start time of app sessions, so the share of sessions without a crash can be calculated.</li>
+</ul>
+<p>A report <strong>never</strong> contains your name, an account, your location, contacts, photos, what you looked at or did in the app, your favourites or settings, or any advertising identifier. Reports are not linked to you, not combined with other data, not used for advertising and not used to track you across apps or websites.</p>
+<p><strong>Turning it off:</strong> Settings → Privacy → "Send anonymous crash reports". When it is off, nothing is sent, and reports saved on the device that were not sent yet are deleted.</p>
+<p><strong>Processor and retention:</strong> Google processes crash reports on our behalf as a service provider under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase terms</a>. Crashlytics keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>.</p>
+<p><strong>Legal basis (EU/UK GDPR):</strong> our legitimate interest in keeping the app working. You can object at any time by turning crash reports off.</p>
 <h2>What stays on your device</h2>
 <p>Your favourites and settings (for example units, quality, haptics and sound) are saved on your device. They are never sent to us. Your phone's own backup (iCloud or Google) may include them like any other app data. Deleting the app deletes them from the device.</p>
 <h2>Network requests</h2>
 <p>The app downloads public scientific content. These requests contain no identifier, account or cookie:</p>
 <ul><li><strong>NASA/JPL Horizons</strong> (<code>ssd.jpl.nasa.gov</code>): only in Science Mode, and only for dates outside the positions bundled with the app. The request contains a numeric object ID and a date range.</li><li><strong>Lightride content servers</strong>: optional content packs (for example extra catalogues).</li></ul>
-<p>Like any web server, these servers see your device's IP address while they answer a request. We do not use it to identify you, and we do not combine it with other data or share it.</p>
+<p>Like any web server, these servers, and Firebase when a crash report is sent, see your device's IP address while they answer a request. We do not use it to identify you, and we do not combine it with other data or share it.</p>
 <h2>Children</h2>
-<p>The app is suitable for all ages and collects no personal information from anyone, including children.</p>
+<p>The app is suitable for all ages and collects no personal information from anyone, including children. Crash reports contain no personal information.</p>
 <h2>Third parties</h2>
-<p>The app contains no third-party advertising or analytics SDKs. The 3D scene uses the Unity runtime. Its hardware statistics reporting is turned off in this app.</p>
+<ul>
+<li><strong>Firebase Crashlytics (Google):</strong> crash reports only, as described above. Google Analytics for Firebase is not included in the app.</li>
+<li>The app contains no advertising or analytics SDKs. The 3D scene uses the Unity runtime. Its hardware statistics, analytics and crash reporting are turned off in this app.</li>
+</ul>
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be posted at this address with a new "Last updated" date.</p>
 <h2>Contact</h2>
